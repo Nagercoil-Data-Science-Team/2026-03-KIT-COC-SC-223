@@ -1,0 +1,36 @@
+﻿* Encoding: UTF-8.
+VARIABLE LABELS
+Q1 "Participate in PE classes"
+Q2 "PE exercises require physical effort"
+Q3 "Exercise intensity appropriate"
+Q4 "Feel physically tired after PE"
+Q5 "Exercise duration improves fitness"
+Q6 "Moderate to vigorous activity in PE"
+Q7 "Exercises challenge physical ability"
+Q8 "Complete assigned physical tasks"
+Q9 "Exercise workload motivates activity"
+Q10 "PE activities improve physical fitness"
+Q11 "PE participation reduces stress"
+Q12 "Feel relaxed after PE activities"
+Q13 "Exercise helps cope with academic pressure"
+Q14 "Feel mentally refreshed after PE"
+Q15 "PE participation manages daily stress"
+Q16 "Exercise reduces tension"
+Q17 "Feel calmer after exercise"
+Q18 "Physical activity reduces anxiety"
+Q19 "Emotionally stable during PE"
+Q20 "Exercise controls worry"
+Q21 "Physical activity increases confidence"
+Q22 "Exercise maintains emotional balance"
+Q23 "PE participation improves mood"
+Q24 "Physical activity increases happiness"
+Q25 "Feel energetic after PE"
+Q26 "Exercise maintains positive attitude"
+Q27 "Regular PE improves mental health"
+Q28 "PE contributes to psychological well-being".
+
+VALUE LABELS Q1 TO Q28
+1 "Strongly Disagree"
+2 "Disagree"
+3 "Agree"
+4 "Strongly Agree".
